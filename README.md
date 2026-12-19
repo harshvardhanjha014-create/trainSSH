@@ -21,9 +21,6 @@ A zero-dependency, browser-based cybersecurity & Linux CLI trainer designed for 
 2. Open `index.html` directly in any modern browser.
    - No build step, backend, or internet connection required (`file://` works out of the box).
 
-### Play Live (GitHub Pages)
-Once you enable GitHub Pages in **Settings → Pages → Deploy from branch (`main` / root)**, link your live URL here:
-`https://<your-username>.github.io/<repo-name>/`
 
 ## Project Structure
 
